@@ -1,6 +1,6 @@
 1. Google Cloud SDKをインストール
 ```
-cloud --version
+gcloud --version
 ```
 2. プロジェクトの設定
 ```
