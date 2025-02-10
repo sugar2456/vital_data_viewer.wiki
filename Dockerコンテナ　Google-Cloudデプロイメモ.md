@@ -8,7 +8,7 @@ gcloud config set project [PROJECT_ID]
 ```
 3. Docker イメージのビルドとプッシュ
 ```
-# GCR に認証
+# google artifactr registry に認証
 gcloud auth configure-docker
 
 # フロントエンドの Docker イメージをビルド
