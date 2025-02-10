@@ -12,16 +12,16 @@ gcloud config set project [PROJECT_ID]
 gcloud auth configure-docker
 
 # フロントエンドの Docker イメージをビルド
-docker build -t gcr.io/[PROJECT_ID]/frontend:latest -f docker/frontend/Dockerfile .
+docker build -f docker/frontend/Dockerfile -t [image-name:tagx] .
 
 # フロントエンドの Docker イメージを GCR にプッシュ
-docker push gcr.io/[PROJECT_ID]/frontend:latest
+docker push [image-name:tagx]
 
 # バックエンドの Docker イメージをビルド
-docker build -t gcr.io/[PROJECT_ID]/backend:latest -f docker/backend/Dockerfile .
+docker build -f docker/backend/Dockerfile -t [image-name:tagx] .
 
 # バックエンドの Docker イメージを GCR にプッシュ
-docker push gcr.io/[PROJECT_ID]/backend:latest
+docker push [image-name:tagx]
 ```
 
 4. Cloud SQL インスタンスの作成
