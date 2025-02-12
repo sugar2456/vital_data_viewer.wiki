@@ -46,7 +46,7 @@ gcloud run deploy backend-service \
   --platform managed \
   --region us-central1 \
   --allow-unauthenticated \
-  --set-env-vars DATABASE_URL=""
+  --set-env-vars DATABASE_URL=database_url,FITBIT_CLIENT_ID=your_cloud_client_id,FITBIT_CLIENT_SECRET=your_cloud_client_secret,...
 ```
 6. Nginx の設定
 ```
