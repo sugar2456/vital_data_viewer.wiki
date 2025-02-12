@@ -48,6 +48,18 @@ gcloud run deploy backend-service \
   --allow-unauthenticated \
   --set-env-vars DATABASE_URL=database_url,FITBIT_CLIENT_ID=your_cloud_client_id,FITBIT_CLIENT_SECRET=your_cloud_client_secret,...
 ```
+
+以下のシークレット情報はコマンドで設定する。
+
+* FITBIT_CLIENT_ID
+* FITBIT_CLIENT_SECRET
+* DB_USERNAME
+* DB_PASSWORD
+* MAIL_USERNAME
+* MAIL_PASSWORD
+* SECRET_KEY
+
+
 6. Nginx の設定
 ```
 # Nginx の Docker イメージをビルド
