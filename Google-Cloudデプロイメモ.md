@@ -76,4 +76,10 @@ gcloud run deploy nginx-service \
   --allow-unauthenticated
 ```
 
+# デプロイしたコンテナの削除
+
+```
+gcloud run services delete [コンテナ名] --region [リージョン名]
+```
+
  
