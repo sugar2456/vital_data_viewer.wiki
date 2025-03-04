@@ -69,3 +69,19 @@ server componentを利用したいならapp router
 データ通信量が多いため、
 server componetを採用したいため、
 app routerを採用する
+
+# 認証
+
+
+## セッション管理
+
+認証情報のセッション管理にはCookieによる管理とデータベース管理を行う方法がある。
+
+### ステートレスセッション
+
+1. セッションの署名に使用される秘密鍵を生成し、それを[環境変数](https://nextjs.org/docs/app/building-your-application/configuring/environment-variables)として保存します。 
+1. セッション管理ライブラリを使用してセッション データを暗号化/復号化するロジックを記述します。
+1. Next.js [cookies](https://nextjs.org/docs/app/api-reference/functions/cookies)API を使用して Cookie を管理します。
+
+
+
