@@ -75,7 +75,7 @@ app routerを採用する
 
 ## セッション管理
 
-認証情報のセッション管理にはCookieによる管理とデータベース管理を行う方法がある。
+認証情報のセッション管理にはCookieによる管理とデータベースで管理を行う方法がある。
 
 ### ステートレスセッション
 
@@ -83,5 +83,9 @@ app routerを採用する
 1. セッション管理ライブラリを使用してセッション データを暗号化/復号化するロジックを記述します。
 1. Next.js [cookies](https://nextjs.org/docs/app/api-reference/functions/cookies)API を使用して Cookie を管理します。
 
+### データベースセッション
 
+1. セッションとデータを保存するテーブルをデータベースに作成します (または、Auth ライブラリがこれを処理するかどうかを確認します)。
+1. セッションの挿入、更新、削除機能を実装する
+1. セッション ID をユーザーのブラウザに保存する前に暗号化し、データベースと Cookie が同期された状態を維持するようにします (これはオプションですが、[ミドルウェア](https://nextjs.org/docs/app/building-your-application/authentication#optimistic-checks-with-middleware-optional)での楽観的認証チェックには推奨されます)。
 
