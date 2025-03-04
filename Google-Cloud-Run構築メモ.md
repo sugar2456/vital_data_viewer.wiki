@@ -30,6 +30,26 @@ Application Load Balancerはhttpを Network Load Balancerはtcp/udpを取り扱�
 
 external ではパブリックIPアドレスが払い出される
 
+# 認証について
+
+Cloud Runを公開するとき、認証付きで公開することができる。
+認証付きで公開した場合、そのままサービスURLから直接アクセスすることができなくなる。
+
+アクセスする際はリクエストの認証ヘッダーにBearerトークンで認証する必要がある。
+
+今回は利用しない
+
+# トラフィック制御
+
+cloud runが発行するデフォルトのurlは利用したくないが、
+ロードバランサ経由カスタムドメインのみからアクセスして欲しい場合、
+以下の設定から通信の制御を行うことが出来る
+
+![image](https://github.com/user-attachments/assets/830dfc80-c85d-4f63-95eb-76ab83012122)
+
+
+
+
 
 
 
