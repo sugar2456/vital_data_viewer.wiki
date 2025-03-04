@@ -47,6 +47,10 @@ cloud runが発行するデフォルトのurlは利用したくないが、
 
 ![image](https://github.com/user-attachments/assets/830dfc80-c85d-4f63-95eb-76ab83012122)
 
+こんな感じでページが見えなくなる
+![image](https://github.com/user-attachments/assets/c42de810-cc48-4b79-a4aa-85b776af8740)
+
+
 
 
 
